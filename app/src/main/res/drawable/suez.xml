@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Ship/Canal icon -->
+    <path
+        android:fillColor="#795548"
+        android:pathData="M4,18l16,0l0,3l-16,0z"/>
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M6,14l12,0l2,4l-16,0z"/>
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M11,3l2,0l0,11l-2,0z"/>
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M13,3l6,5l-6,0z"/>
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M2,18h20v1H2z"/>
+</vector>
+

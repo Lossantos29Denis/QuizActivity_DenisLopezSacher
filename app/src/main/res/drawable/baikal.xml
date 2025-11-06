@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Lake with mountains -->
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M2,14h20v7H2z"/>
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M3,15c0,0 2,-0.5 4,-0.5s3,0.5 5,0.5s3,-0.5 5,-0.5s3,0.5 4,0.5v1c-1,0 -2,-0.5 -4,-0.5s-3,0.5 -5,0.5s-3,-0.5 -5,-0.5s-3,0.5 -4,0.5z"/>
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M5,7l3,-4l3,4l3,-4l3,4l3,-4v7H5z"/>
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M8,3l3,4H5z"/>
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M14,3l3,4h-6z"/>
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M17,6l2,3v5h-2z"/>
+</vector>
+

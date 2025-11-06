@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Mountains and river -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M14,6l-4.5,11l2,0l1.5,-3.5l4,0l1.5,3.5l2,0z M13.5,12l1.5,-4l1.5,4z"/>
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M2,15l5,-9l5,9z"/>
+    <path
+        android:fillColor="#BCAAA4"
+        android:pathData="M14,15l4,-7l4,7z"/>
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M3,18c0,0 2,-1 4,-1s3,1 5,1s3,-1 5,-1s3,1 4,1v3H3z"/>
+</vector>
+
